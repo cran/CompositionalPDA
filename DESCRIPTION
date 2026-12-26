@@ -1,0 +1,18 @@
+Package: CompositionalPDA
+Type: Package
+Title: Discriminant Analysis for Compositional Data Using Power
+        Transformations
+Version: 1.0
+Date: 2026-11-30
+Authors@R: person("Michail", "Tsagris", role = c("aut", "cre"), email = "mtsagris@uoc.gr")
+Author: Michail Tsagris [aut, cre]
+Maintainer: Michail Tsagris <mtsagris@uoc.gr>
+Depends: R (>= 4.0)
+Imports: Compositional, graphics, mda, parallel, rangen, Rfast, stats
+Suggests: CompositionalSR, Rfast2
+Description: Regularied and flexible discriminant analysis, and naive Bayes classifiers with compositional data using power--transformations. The relevant papers are : Greenacre M. (2024) <doi:10.1007/s11634-024-00600-x>, Clarotto L., Allard D. and Menafoglio A. (2022) <doi:10.1016/j.spasta.2021.100570>, Tsagris M., Preston S. and Wood A.T.A. (2016) <doi:10.1007/s00357-016-9207-5>, Tsagris M.T., Preston S. and Wood A.T.A. (2011) <doi:10.48550/arXiv.1106.1451>, Greenacre M. (2009) <doi:10.1016/j.csda.2008.09.001>.  
+License: GPL (>= 2)
+NeedsCompilation: no
+Packaged: 2026-11-30 06:29:27 UTC; mtsag
+Repository: CRAN
+Date/Publication: 2026-12-26 16:10:10 UTC
